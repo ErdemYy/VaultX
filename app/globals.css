@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #030303;
+}
+
+html {
+  min-height: 100%;
+  background: #030303;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(circle at 72% 12%, rgba(30, 58, 138, 0.2), transparent 34rem),
+    radial-gradient(circle at 18% 78%, rgba(212, 175, 55, 0.11), transparent 28rem),
+    linear-gradient(135deg, #030303 0%, #050816 50%, #030303 100%);
+  color: #f7f3e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.36);
+  color: #fffdf5;
+}
+
+.vault-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent);
+}
